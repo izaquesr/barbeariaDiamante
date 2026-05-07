@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Black Gold Barber Shop</title>
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <nav>
+        <div class="nav-logo">Barber <span>Shop</span></div>
+        <div class="nav-links">
+            <a href="#services">Serviços</a>
+            <a href="#booking">Agendamento</a>
+            <a href="#location">Localização</a>
+        </div>
+        <button class="nav-cta"
+            onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'})">Agendar</button>
+    </nav>
+
+    <!-- HERO -->
+    <div class="hero">
+        <div class="pole">
+            <div class="pole-stripe"></div>
+            <div class="pole-stripe"></div>
+            <div class="pole-stripe"></div>
+            <div class="pole-stripe"></div>
+            <div class="pole-stripe"></div>
+            <div class="pole-stripe"></div>
+            <div class="pole-stripe"></div>
+        </div>
+        <div class="pole pole-right">
+            <div class="pole-stripe"></div>
+            <div class="pole-stripe"></div>
+            <div class="pole-stripe"></div>
+            <div class="pole-stripe"></div>
+            <div class="pole-stripe"></div>
+            <div class="pole-stripe"></div>
+            <div class="pole-stripe"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-tag">✂ Est. Desde 2020 ✂</div>
+            <h1>Barber <em>Shop</em></h1>
+            <div class="hero-divider"></div>
+            <p class="hero-sub">Tradição, precisão e estilo em cada detalhe.<br>Sua melhor versão começa aqui.</p>
+            <div style="height:32px;"></div>
+        </div>
+    </div>
+
+    <!-- HOURS STRIP -->
+    <div class="hours-strip">
+        <span>🕗 Horário de Atendimento</span>
+        <span><strong>Segunda a Sábado</strong> · 08h00 às 20h00</span>
+        <span>📍 São Paulo – SP</span>
+    </div>
+
+    <!-- SERVICES -->
+    <section id="services">
+        <div class="sec-label">✂ Nossos Serviços</div>
+        <div class="sec-title">O QUE <em>FAZEMOS</em></div>
+        <div class="sec-rule"></div>
+        <div class="services-grid">
+
+            <div class="srv-card">
+                <div class="srv-icon">✂️</div>
+                <div class="srv-name">Corte + Barba</div>
+                <div class="srv-desc">O combo completo. Corte de cabelo estiloso com acabamento de barba detalhado.
+                    Navalha inclusa.</div>
+                <div class="srv-price">R$ 60 <span>/ combo</span></div>
+            </div>
+
+            <div class="srv-card">
+                <div class="srv-icon">🪒</div>
+                <div class="srv-name">Barba</div>
+                <div class="srv-desc">Modelagem, aparagem e acabamento de barba com navalha e toalha quente.</div>
+                <div class="srv-price">R$ 30 <span>/ serviço</span></div>
+            </div>
+
+            <div class="srv-card">
+                <div class="srv-icon">💈</div>
+                <div class="srv-name">Corte de Cabelo</div>
+                <div class="srv-desc">Corte personalizado conforme seu estilo, do clássico ao moderno, com acabamento
+                    preciso.</div>
+                <div class="srv-price">R$ 40 <span>/ serviço</span></div>
+            </div>
+
+            <div class="srv-card">
+                <div class="srv-icon">👁️</div>
+                <div class="srv-name">Sobrancelha</div>
+                <div class="srv-desc">Design e modelagem de sobrancelha com pinça e navalha para um visual limpo e
+                    definido.</div>
+                <div class="srv-price">R$ 15 <span>/ serviço</span></div>
+            </div>
+
+            <div class="srv-card">
+                <div class="srv-icon">👑</div>
+                <div class="srv-name">Cabelo + Barba + Sobrancelha</div>
+                <div class="srv-desc">O pacote completo. Transformação total com corte, barba e sobrancelha em uma única
+                    visita.</div>
+                <div class="srv-price">R$ 70 <span>/ pacote</span></div>
+            </div>
+
+            <div class="srv-card">
+                <div class="srv-icon">✨</div>
+                <div class="srv-name">Luzes & Alisante</div>
+                <div class="srv-desc">Mechas, luzes platinadas ou escurecimento. Alisamento progressivo com produtos
+                    premium.</div>
+                <div class="srv-price">A consultar <span>/ sob orçamento</span></div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- BOOKING -->
+    <section id="booking">
+        <div class="sec-label">📅 Agendamento</div>
+        <div class="sec-title">MARQUE SEU <em>HORÁRIO</em></div>
+        <div class="sec-rule"></div>
+
+        <div class="booking-grid">
+            <div class="booking-info">
+                <p>Agende com facilidade e garanta seu lugar na cadeira. Preencha o formulário e a confirmação vai
+                    direto para o WhatsApp do barbeiro.</p>
+                <ul class="info-list">
+                    <li><span class="ico">🕗</span><span>Atendemos de <strong>segunda a sábado</strong>, das <strong>8h
+                                às 20h</strong>.</span></li>
+                    <li><span class="ico">✂</span><span>Escolha o serviço desejado e confirme o horário
+                            disponível.</span></li>
+                    <li><span class="ico">📱</span><span>Após o envio, o barbeiro irá confirmar seu agendamento pelo
+                            WhatsApp.</span></li>
+                    <li><span class="ico">📍</span><span>Atendemos presencialmente em São Paulo – SP. Consulte o mapa
+                            abaixo.</span></li>
+                </ul>
+
+                <div class="warning-box">
+                    <span class="warn-icon">⚠️</span>
+                    <p><strong>Atenção:</strong> Toleramos até <strong>10 minutos de atraso</strong>. Após esse tempo, o
+                        horário poderá ser repassado a outro cliente. Por favor, seja pontual!</p>
+                </div>
+            </div>
+
+            <form class="booking-form" onsubmit="enviarAgendamento(event)">
+                <div class="form-group">
+                    <label>Nome Completo *</label>
+                    <input type="text" id="nome" placeholder="Ex: Carlos Eduardo Silva" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Data do Agendamento *</label>
+                        <input type="date" id="data" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Horário *</label>
+                        <input id="horario" type="text" placeholder="Escolha um Horário">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Serviço Desejado *</label>
+                    <select id="servico" required>
+                        <option value="">Selecione o serviço</option>
+                        <option>✂️ Corte de Cabelo + Barba – R$ 60</option>
+                        <option>🪒 Somente Barba – R$ 30</option>
+                        <option>💈 Somente Corte de Cabelo – R$ 40</option>
+                        <option>👁️ Sobrancelha – R$ 15</option>
+                        <option>👑 Corte + Barba + Sobrancelha – R$ 70</option>
+                        <option>✨ Luzes / Alisante – A consultar</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM11.999 0C5.373 0 0 5.373 0 12c0 2.117.554 4.101 1.523 5.824L.057 23.998l6.332-1.46A11.935 11.935 0 0012 24c6.627 0 12-5.373 12-12S18.626 0 11.999 0zm.001 21.818a9.8 9.8 0 01-5.012-1.373l-.36-.214-3.754.865.934-3.648-.234-.375A9.757 9.757 0 012.18 12c0-5.42 4.4-9.818 9.82-9.818 5.422 0 9.82 4.399 9.82 9.818s-4.397 9.818-9.82 9.818z" />
+                    </svg>
+                    Confirmar via WhatsApp
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- LOCATION -->
+    <section id="location">
+        <div class="sec-label">📍 Onde Estamos</div>
+        <div class="sec-title">NOSSA <em>LOCALIZAÇÃO</em></div>
+        <div class="sec-rule"></div>
+
+        <div class="map-wrapper">
+            <div class="map-details">
+                <p>Estamos localizados em São Paulo – SP, em um espaço cuidadosamente preparado para oferecer a melhor
+                    experiência em barbearia clássica.</p>
+
+                <div class="map-detail-row">
+                    <span class="map-detail-icon">📍</span>
+                    <div class="map-detail-text">
+                        <strong>Endereço</strong>
+                        <span>São Paulo – SP<br><em style="font-size:.78rem;color:var(--gold);">(Endereço completo em
+                                breve)</em></span>
+                    </div>
+                </div>
+
+                <div class="map-detail-row">
+                    <span class="map-detail-icon">🕗</span>
+                    <div class="map-detail-text">
+                        <strong>Horário de Funcionamento</strong>
+                        <span>Segunda a Sábado<br>08h00 – 20h00</span>
+                    </div>
+                </div>
+
+                <div class="map-detail-row">
+                    <span class="map-detail-icon">📵</span>
+                    <div class="map-detail-text">
+                        <strong>Domingo</strong>
+                        <span>Fechado</span>
+                    </div>
+                </div>
+
+                <div class="map-detail-row">
+                    <span class="map-detail-icon">📱</span>
+                    <div class="map-detail-text">
+                        <strong>WhatsApp / Contato</strong>
+                        <span id="contatoNum">(11) 9 9999-9999</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="map-embed">
+                <!-- São Paulo city center coordinates -->
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d234065.62697088513!2d-46.92496!3d-23.68192!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce448183a461d1%3A0x9ba94b08ff335bae!2sS%C3%A3o%20Paulo%2C%20SP!5e0!3m2!1spt-BR!2sbr!4v1714000000000!5m2!1spt-BR!2sbr"
+                    allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-logo">BLACK GOLD BARBER</div>
+        <div class="footer-copy">© 2025 Black Gold Barber Shop · São Paulo – SP · Todos os direitos reservados.</div>
+    </footer>
+
+    <!-- TOAST -->
+    <div class="toast" id="toast">✓ Redirecionando para o WhatsApp...</div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
