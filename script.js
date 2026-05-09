@@ -20,6 +20,20 @@ window.addEventListener('DOMContentLoaded', () => {
     });
 });
 
+// Arrumando as coisas do horario pra não ter problema
+const horarioInput = document.getElementById('horario');
+
+horarioInput.addEventListener('input', () => {
+    let valor = horarioInput.value.replace(/\D/g, '');
+
+    if (valor.length > 2) {
+        valor = valor.slice(0, 2) + ':' + valor.slice(2, 4);
+    }
+
+    horarioInput.value = valor;
+});
+
+
 // ── ENVIAR ──
 function enviarAgendamento(e) {
     e.preventDefault();
@@ -29,7 +43,7 @@ function enviarAgendamento(e) {
     const horario = document.getElementById('horario').value;
     const servico = document.getElementById('servico').value;
 
-    if (!nome || !data || !horario || !servico) {
+    if (!nome || !data || !horario) {
         alert('Por favor, preencha todos os campos obrigatórios.');
         return;
     }
@@ -46,7 +60,11 @@ function enviarAgendamento(e) {
     msg += `👤 *Nome:* ${nome}\n`;
     msg += `📅 *Data:* ${dataFormatada}\n`;
     msg += `🕐 *Horário:* ${horario}\n`;
-    msg += `✂️ *Serviço:* ${servico}\n`;
+
+    if (servico.trim() !== "") {
+        msg += `✂️ *Serviço:* ${servico}\n`;
+    }
+
     msg += `\n⚠️ _Estou ciente de que o limite de tolerância de atraso é de 10 minutos._\n`;
     msg += `\n_Mensagem enviada pelo site da barbearia._`;
 
